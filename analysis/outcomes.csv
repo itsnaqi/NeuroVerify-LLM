@@ -1,0 +1,13 @@
+category,first,final
+answered,15,18
+entity_sort,5,4
+generation_aborted,4,2
+inconsistent,4,4
+invalid_characters,2,3
+invalid_json,1,0
+missing_arguments,1,2
+other_translation,1,0
+parentheses,5,2
+premise_count,5,6
+sort_mismatch,1,1
+unbound_variable,6,8

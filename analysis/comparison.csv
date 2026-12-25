@@ -1,0 +1,6 @@
+method,n,correct,wrong,failed,accuracy
+cot,50,26,24,0,0.52
+z3,50,6,9,35,0.12
+feedback,50,9,9,32,0.18
+fallback_only,50,10,9,31,0.2
+replay,50,12,10,28,0.24

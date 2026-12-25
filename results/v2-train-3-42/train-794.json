@@ -1,0 +1,20 @@
+{
+  "id": "train-794",
+  "gold": "Unknown",
+  "cot": "False",
+  "z3": "Unknown",
+  "feedback": "Unknown",
+  "cot_seconds": 1.6338809380000612,
+  "z3_seconds": 1.7753753340000458,
+  "feedback_seconds": 3.6418222579999338,
+  "retried": true,
+  "diagnostic": "Counterexample with claim false: [Unhappy = [else -> False],\n Hungry = [else -> False],\n Uncomfortable = [else -> False]]",
+  "remaining": "",
+  "retry_prediction": "Unknown",
+  "fallback": false,
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that if a person is hungry, they are uncomfortable, and if they are uncomfortable, they are unhappy. Therefore, if a person is not hungry, they are not uncomfortable, and since they are not unhappy if they are not uncomfortable, they are unhappy.\", \"label\": \"False\"}",
+  "translation_raw": "{\"p1\":\"(forall ((x E)) (=> (Hungry x) (Uncomfortable x)))\",\"p2\":\"(forall ((x E)) (=> (Uncomfortable x) (Unhappy x)))\",\"claim\":\"(forall ((x E)) (=> (not (Hungry x)) (Unhappy x)))\",\"label\":\"True\"}",
+  "retry_raw": "{\"p1\":\"(forall ((x E)) (=> (Hungry x) (Uncomfortable x)))\",\"p2\":\"(forall ((x E)) (=> (Uncomfortable x) (Unhappy x)))\",\"claim\":\"(forall ((x E)) (=> (not (Hungry x)) (Unhappy x)))\",\"label\":\"Unknown\"}",
+  "normalized": null,
+  "retry_normalized": null
+}

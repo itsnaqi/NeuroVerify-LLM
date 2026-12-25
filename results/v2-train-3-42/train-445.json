@@ -1,0 +1,20 @@
+{
+  "id": "train-445",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.849529039999993,
+  "z3_seconds": 6.606170342000041,
+  "feedback_seconds": 13.489686517999985,
+  "retried": true,
+  "diagnostic": "Translation error: b'(error \"line 10 column 131: unknown constant And (Bool) \\ndeclared: (declare-fun And () E) \")\\n(error \"line 12 column 63: unknown constant E\")\\n'",
+  "remaining": "Translation error: b'(error \"line 11 column 63: unknown constant E\")\\n'",
+  "retry_prediction": "Failure",
+  "fallback": false,
+  "baseline_raw": "{\"reasoning\": \"From the premises, we can conclude that Clyde is fascinated by the history of the Renaissance and other past eras. This is because he either is or is not nostalgic academics who enjoy learning. If he is, then he attends Renaissance fairs regularly. If he is not, then he is focused on the future and industry professions, which means he does not enjoy dressing up in old-fashioned and historical period clothing. Since he does attend Renaissance fairs regularly, he must be fascinated by the history of the Renaissance and other past eras.\", \"label\": \"True\"}",
+  "translation_raw": "{\"p1\":\"(forall ((x E)) (=> (AttendsRenaissanceFairsRegularly x) (And (EnjoysDressingUpInOldFashionedAndHistoricalPeriodClothing x))))\",\"p2\":\"(forall ((x E)) (=> (FascinatedByHistoryOfRenaissanceAndOtherPastEras x) (AttendsRenaissanceFairsRegularly x)))\",\"p3\":\"(xor (FascinatedByHistoryOfRenaissanceAndOtherPastEras E) (NostalgicAcademicWhoEnjoysLearning E))\",\"p4\":\"(forall ((x E)) (=> (FocusedOnFutureAndIndustryProfessions x) (not (NostalgicAcademicWhoEnjoysLearning x))))\",\"p5\":\"(forall ((x E)) (=> (HistoricalProfessorWhoIsPassionateAboutJobAndSubject x) (NostalgicAcademicWhoEnjoysLearning x)))\",\"p6\":\"(forall ((x E)) (=> (not (FocusedOnFutureAndIndustryProfessions x)) (not (FocusedOnFutureAndIndustryProfessions x)) (not (EnjoysDressingUpInOldFashionedAndHistoricalPeriodClothing x))))\",\"claim\":\"(AttendsRenaissanceFairsRegularly clyde)\",\"label\":\"True\"}",
+  "retry_raw": "{\"p1\":\"(forall ((x E)) (=> (AttendsRenaissanceFairsRegularly x) (and (EnjoysDressingUpInOldFashionedAndHistoricalPeriodClothing x))))\",\"p2\":\"(forall ((x E)) (=> (FascinatedByHistoryOfRenaissanceAndOtherPastEras x) (AttendsRenaissanceFairsRegularly x)))\",\"p3\":\"(xor (FascinatedByHistoryOfRenaissanceAndOtherPastEras E) (NostalgicAcademicWhoEnjoysLearning E))\",\"p4\":\"(forall ((x E)) (=> (FocusedOnFutureAndIndustryProfessions x) (not (NostalgicAcademicWhoEnjoysLearning x))))\",\"p5\":\"(forall ((x E)) (=> (HistoricalProfessorWhoIsPassionateAboutJobAndSubject x) (NostalgicAcademicWhoEnjoysLearning x)))\",\"p6\":\"(forall ((x E)) (=> (not (FocusedOnFutureAndIndustryProfessions x)) (and (not (FocusedOnFutureAndIndustryProfessions x)) (not (EnjoysDressingUpInOldFashionedAndHistoricalPeriodClothing x)))))\",\"claim\":\"(AttendsRenaissanceFairsRegularly clyde)\",\"label\":\"True\"}",
+  "normalized": null,
+  "retry_normalized": null
+}

@@ -1,0 +1,6 @@
+id,gold,cot,z3,feedback,cot_seconds,z3_seconds,feedback_seconds,retried,diagnostic,remaining,retry_prediction,fallback
+train-583,True,False,Unknown,Unknown,42.91201078100005,6.051084104999973,6.051084104999973,False,,,,False
+train-794,Unknown,False,Unknown,Unknown,1.6338809380000612,1.7753753340000458,3.6418222579999338,True,"Counterexample with claim false: [Unhappy = [else -> False],
+ Hungry = [else -> False],
+ Uncomfortable = [else -> False]]",,Unknown,False
+train-445,Unknown,True,Failure,Failure,2.849529039999993,6.606170342000041,13.489686517999985,True,"Translation error: b'(error ""line 10 column 131: unknown constant And (Bool) \ndeclared: (declare-fun And () E) "")\n(error ""line 12 column 63: unknown constant E"")\n'","Translation error: b'(error ""line 11 column 63: unknown constant E"")\n'",Failure,False
