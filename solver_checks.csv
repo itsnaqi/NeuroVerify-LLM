@@ -1,0 +1,4 @@
+id,translation,gold,z3,matched,data_sha256
+validation-133,manual,True,True,True,6922c988ef10987bd6545568ee8e63e897af80994591fa20539767da58f8e3d1
+validation-122,manual,Unknown,Unknown,True,6922c988ef10987bd6545568ee8e63e897af80994591fa20539767da58f8e3d1
+validation-180,manual,False,False,True,6922c988ef10987bd6545568ee8e63e897af80994591fa20539767da58f8e3d1

@@ -1,0 +1,163 @@
+id,gold,cot,z3,feedback,cot_seconds,z3_seconds,feedback_seconds,retried,diagnostic,remaining
+validation-48,False,True,Failure,Failure,4.838432657000112,4.3334291759999815,8.201096542999949,True,"Translation error: b'(error ""line 13 column 49: Sorts Bool and E are incompatible"")\n(error ""line 15 column 31: Sorts Bool and E are incompatible"")\n(error ""line 18 column 30: Sorts Bool and E are incompatible"")\n'","Translation error: b'(error ""line 13 column 38: Sorts Bool and E are incompatible"")\n(error ""line 15 column 31: Sorts Bool and E are incompatible"")\n(error ""line 18 column 30: Sorts Bool and E are incompatible"")\n'"
+validation-79,False,True,Failure,Failure,6.6652425380000295,4.883576664999964,9.838476653000043,True,"Translation error: b'(error ""line 9 column 24: unknown constant x"")\n(error ""line 10 column 29: unknown constant x"")\n(error ""line 11 column 29: unknown constant x"")\n(error ""line 12 column 24: unknown constant x"")\n(error ""line 13 column 24: unknown constant x"")\n'","Translation error: b'(error ""line 9 column 24: unknown constant x"")\n(error ""line 10 column 29: unknown constant x"")\n(error ""line 11 column 29: unknown constant x"")\n(error ""line 12 column 24: unknown constant x"")\n(error ""line 13 column 24: unknown constant x"")\n'"
+validation-6,True,True,Unknown,Unknown,3.540590462000182,7.77987624299999,15.796409726000093,True,"Counterexample with claim false: [James = E!val!1,
+ Manager = E!val!0,
+ InOtherCountries = [else -> Not(Var(0) == E!val!0)],
+ HasLunchInCompany = [else -> True],
+ IsManager = [else -> True],
+ HasLunchAtHome = [else -> False],
+ SchedulesMeeting = [else -> True],
+ AppearsInCompany = [else -> True],
+ WorksRemotelyFromHome = [else -> Not(Var(0) == E!val!0)]]",
+validation-14,Unknown,Unknown,Unknown,Failure,2.7991823709999153,3.5062015390001307,7.257928876000051,True,"Counterexample with claim false: [GameCompany = E!val!1,
+ LegendOfZelda = E!val!0,
+ JapaneseGameCompany = [else -> Var(0) == E!val!0],
+ SellsMoreThanOneMillion = [else -> Var(0) == E!val!0],
+ GameInTop10List = [else -> Var(0) == E!val!0]]",Translation error: Invalid SMT expression: (~(JapaneseGameCompany GameCompany))
+validation-38,True,True,Failure,Failure,3.0800568170000133,4.333118932999923,8.89597281500005,True,"Translation error: b'(error ""line 8 column 22: unknown constant E"")\n(error ""line 9 column 24: unknown constant E"")\n(error ""line 10 column 31: unknown constant E"")\n(error ""line 11 column 16: unknown constant E"")\n(error ""line 12 column 24: unknown constant E"")\n'","Translation error: b'(error ""line 8 column 22: unknown constant E"")\n(error ""line 9 column 24: unknown constant E"")\n(error ""line 10 column 31: unknown constant E"")\n(error ""line 11 column 16: unknown constant E"")\n(error ""line 12 column 24: unknown constant E"")\n'"
+validation-160,True,True,Failure,Failure,3.5481554610000785,8.37370070299994,15.424910876000013,True,Translation error: Expecting value: line 1 column 1 (char 0),Translation error: Expected exactly 7 premise expressions
+validation-191,False,Unknown,Failure,Failure,4.458071701000108,4.4581794659998195,8.86610859099983,True,The translated premises contradict each other.,The translated premises contradict each other.
+validation-131,Unknown,True,True,True,3.3405318640000132,6.1788411449999785,6.1788411449999785,False,,
+validation-70,True,True,Failure,Failure,2.6970006270000795,4.334411010999929,7.66853154599994,True,Translation error: Expected one balanced expression: (Badults Badults) (Piloted_In_July_2013 Badults) (On_BBC_Three Badults),"Translation error: Invalid SMT expression: (= Badults (Working_Title ""The_Secret_Dude_Society""))"
+validation-165,Unknown,False,Failure,Failure,2.0822024190001684,4.062228670000195,8.073761245000014,True,"Translation error: b'(error ""line 12 column 62: unknown constant y"")\n(error ""line 13 column 28: unknown constant z"")\n'","Translation error: b'(error ""line 12 column 57: invalid function application, arguments missing"")\n(error ""line 13 column 28: unknown constant z"")\n'"
+validation-111,True,True,Failure,Failure,4.577025967000054,8.85275555599992,16.553084463000005,True,Translation error: Expecting value: line 1 column 1 (char 0),Translation error: Expected exactly 6 premise expressions
+validation-86,True,True,Unknown,Unknown,4.578652295999973,5.164395913999897,10.544253026999968,True,"Counterexample with claim false: [subway = E!val!1,
+ PopularAmongLocalResidents = [else ->
+                               Not(Var(0) == E!val!0)],
+ TakeOutService = [E!val!1 -> True, else -> False],
+ RatingGreaterThan9 = [else -> Not(Var(0) == E!val!0)],
+ ListedInYelp = [else -> Not(Var(0) == E!val!0)],
+ ManyNegativeReviews = [else -> Var(0) == E!val!0]]","Counterexample with claim false: [subway = E!val!1,
+ PopularAmongLocalResidents = [else ->
+                               Not(Var(0) == E!val!0)],
+ TakeOutService = [E!val!1 -> True, else -> False],
+ RatingGreaterThan9 = [else -> Not(Var(0) == E!val!0)],
+ ListedInYelp = [else -> Not(Var(0) == E!val!0)],
+ ManyNegativeReviews = [else -> Var(0) == E!val!0]]"
+validation-53,False,False,Failure,Failure,2.6463611369999853,10.098859246999837,15.75356071599981,True,Translation error: Expecting value: line 1 column 1 (char 0),Translation error: Expected exactly 6 premise expressions
+validation-198,False,True,True,True,8.742014575999974,5.517194233000055,11.133460388000003,True,"Counterexample with claim true: [KiKi = E!val!0,
+ Dog = [else -> True],
+ Jumps = [else -> False],
+ Barks = [else -> True],
+ LikesJane = [else -> False],
+ HasLegs = [else -> False],
+ Terricolous = [else -> False]]","Counterexample with claim true: [KiKi = E!val!0,
+ Dog = [else -> True],
+ Jumps = [else -> False],
+ Barks = [else -> True],
+ LikesJane = [else -> False],
+ HasLegs = [else -> False],
+ Terricolous = [else -> False]]"
+validation-46,Unknown,True,Failure,Failure,2.820473682000056,2.4350287160000335,4.914628136999909,True,The translated premises contradict each other.,The translated premises contradict each other.
+validation-107,True,Unknown,Unknown,Unknown,2.9246577309997974,4.65135499400003,4.65135499400003,False,,
+validation-194,False,False,Unknown,Unknown,1.8565380759998789,1.80345563700007,3.68224484700022,True,"Counterexample with claim true: [Happy = [else -> True], Sad = [else -> True]]","Counterexample with claim true: [Happy = [else -> True], Sad = [else -> True]]"
+validation-31,Unknown,True,Failure,Failure,3.128566666999859,6.983159059000172,14.42868624100015,True,Translation error: Invalid SMT expression: (or (GrandSlamChampion ?x) (OscarNominatedActor ?x)),Translation error: Invalid SMT expression: (or (GrandSlamChampion ?x) (and (OscarNominatedActor ?x) (Celebrity ?x)))
+validation-166,False,Unknown,Failure,Failure,4.0978799909999,4.948410870000089,9.934500602000071,True,"Translation error: b'(error ""line 13 column 40: invalid function application, arguments missing"")\n(error ""line 14 column 33: invalid function application, arguments missing"")\n'","Translation error: b'(error ""line 13 column 40: invalid function application, arguments missing"")\n(error ""line 14 column 33: invalid function application, arguments missing"")\n'"
+validation-3,False,True,Failure,False,6.900618136000048,9.971322009000005,20.040227717000107,True,Translation error: Expected exactly 6 premise expressions,"Claim unsat, negation sat. Check the translation."
+validation-126,Unknown,False,Failure,Failure,3.5118975949999367,6.200118527000086,12.547623840000142,True,"Translation error: b'(error ""line 16 column 78: unknown constant y"")\n'","Translation error: b'(error ""line 16 column 46: unknown constant y"")\n'"
+validation-197,Unknown,True,Failure,Failure,1.8880499540000528,6.235837746000016,12.367898658000058,True,Translation error: Expected exactly 6 premise expressions,Translation error: Expected exactly 6 premise expressions
+validation-148,True,True,True,True,3.6737303499999143,4.244151858999885,8.660086814999886,True,"Claim sat, negation unsat. Check the translation.",
+validation-81,True,True,Unknown,Unknown,5.7141264550000415,4.307842394999852,8.669932474999996,True,"Counterexample with claim false: [B = E!val!0,
+ Spicy = [else -> False],
+ Cupcake = [else -> True],
+ Hotpot = [else -> True],
+ Bakery = [else -> True],
+ ProductOfBakedByMelissa = [else -> True]]","Counterexample with claim true: [B = E!val!0,
+ Spicy = [else -> False],
+ Cupcake = [else -> False],
+ Bakery = [else -> False],
+ ProductOfBakedByMelissa = [else -> False],
+ Hotpot = [else -> False]]"
+validation-37,True,True,Failure,Failure,2.0346850619998804,5.542786275000026,10.42588049799997,True,"Translation error: b'(error ""line 12 column 22: unknown constant E"")\n(error ""line 15 column 22: unknown constant E"")\n(error ""line 17 column 48: unknown constant Beethoven"")\n'",Translation error: Expected exactly 7 premise expressions
+validation-139,True,True,Unknown,Unknown,2.450687377000122,5.713681847999851,11.588729078999904,True,"Counterexample with claim false: [SupervisedLearning = [else -> Var(0) == E!val!0],
+ UnsupervisedLearning = [else -> False],
+ ReinforcementLearning = [else -> Not(Var(0) == E!val!0)],
+ StateOfTheArtTextSummarizationModel = [else ->
+                                        Var(0) == E!val!0],
+ LabelledData = [else -> True],
+ MachineLearningAlgorithm = [else -> True]]","Counterexample with claim true: [SupervisedLearning = [else -> True],
+ UnsupervisedLearning = [else -> False],
+ ReinforcementLearning = [else -> False],
+ StateOfTheArtTextSummarizationModel = [else -> True],
+ LabelledData = [else -> True],
+ MachineLearningAlgorithm = [else -> True]]"
+validation-163,Unknown,True,Unknown,Unknown,2.4676297189998877,3.8186116980000406,7.75497191300019,True,"Counterexample with claim false: [Will_Compose = [else -> False],
+ Wants_To_Compose = [else -> False],
+ Likes_Music = [else -> False],
+ Can_Compose = [else -> True],
+ Has_Access_To_Program = [else -> True]]","Counterexample with claim true: [Will_Compose = [else -> True],
+ Wants_To_Compose = [else -> False],
+ Likes_Music = [else -> False],
+ Can_Compose = [else -> False],
+ Has_Access_To_Program = [else -> False]]"
+validation-77,Unknown,True,Failure,Failure,1.7943134569998165,4.339648734999855,8.791554958999996,True,"Translation error: b'(error ""line 9 column 24: unknown constant x"")\n(error ""line 10 column 29: unknown constant x"")\n(error ""line 11 column 29: unknown constant x"")\n(error ""line 12 column 24: unknown constant x"")\n(error ""line 13 column 24: unknown constant x"")\n(error ""line 14 column 29: unknown constant x"")\n'","Translation error: b'(error ""line 9 column 24: unknown constant x"")\n(error ""line 10 column 29: unknown constant x"")\n(error ""line 11 column 29: unknown constant x"")\n(error ""line 12 column 24: unknown constant x"")\n(error ""line 13 column 24: unknown constant x"")\n(error ""line 14 column 29: unknown constant x"")\n'"
+validation-4,Unknown,True,Failure,Failure,3.9813631800000167,5.921600584000089,11.894821615999945,True,Translation error: Unbalanced expression: (forall ((x E)) (=> (WorkingRemotelyFromHome x) (InOtherCountries x)),"Translation error: b'(error ""line 12 column 31: unknown constant x"")\n(error ""line 13 column 28: unknown constant x"")\n(error ""line 15 column 61: unknown constant WorkingRemotelyFromHome ((Array E Bool)) \ndeclared: (declare-fun WorkingRemotelyFromHome (E) Bool) "")\n(error ""line 16 column 26: unknown constant x"")\n'"
+validation-39,False,False,Unknown,Unknown,2.260384897999984,6.591932364000058,13.530788856000072,True,"Counterexample with claim false: [SymphonyNo9 = E!val!3,
+ ViennaMusicSociety = E!val!6,
+ Beethoven = E!val!1,
+ is = [else -> True],
+ equals = [else -> True],
+ Composers = [else -> True],
+ Conductor = [else -> True],
+ writes = [else -> True],
+ Orchestra = [else ->
+              Or(Var(0) == E!val!4,
+                 And(Var(0) == E!val!5,
+                     Not(Var(0) == E!val!4)),
+                 And(Not(Var(0) == E!val!1),
+                     Not(Var(0) == E!val!5),
+                     Not(Var(0) == E!val!4)))],
+ premieres = [else -> True],
+ leads = [else -> True],
+ MusicPiece = [else -> True]]","Counterexample with claim false: [SymphonyNo9 = E!val!3,
+ ViennaMusicSociety = E!val!6,
+ Beethoven = E!val!1,
+ is = [else -> True],
+ equals = [else -> True],
+ Composers = [else -> True],
+ Conductor = [else -> True],
+ writes = [else -> True],
+ Orchestra = [else ->
+              Or(Var(0) == E!val!4,
+                 And(Var(0) == E!val!5,
+                     Not(Var(0) == E!val!4)),
+                 And(Not(Var(0) == E!val!1),
+                     Not(Var(0) == E!val!5),
+                     Not(Var(0) == E!val!4)))],
+ premieres = [else -> True],
+ leads = [else -> True],
+ MusicPiece = [else -> True]]"
+validation-16,True,True,Failure,Failure,1.8154714490001425,2.4793941920002,5.0222457079999,True,The translated premises contradict each other.,The translated premises contradict each other.
+validation-200,False,False,Failure,Failure,4.029388108000148,5.107402512000135,10.285824715000217,True,The translated premises contradict each other.,The translated premises contradict each other.
+validation-62,Unknown,True,Failure,Failure,2.431415238000227,4.788880254000105,9.727627076999852,True,"Translation error: b'(error ""line 12 column 16: unknown constant E"")\n(error ""line 14 column 16: unknown constant E"")\n'","Translation error: b'(error ""line 12 column 11: unknown constant E"")\n(error ""line 14 column 21: unknown constant E"")\n'"
+validation-85,Unknown,False,Failure,Failure,5.184913418000178,6.488468476999969,13.130490069999723,True,"Translation error: b'(error ""line 11 column 45: unknown constant E"")\n(error ""line 12 column 41: unknown constant E"")\n'","Translation error: b'(error ""line 11 column 45: unknown constant E"")\n(error ""line 12 column 41: unknown constant E"")\n'"
+validation-112,Unknown,True,Unknown,Unknown,2.338220273999923,2.7177059529999497,5.549332520000007,True,"Counterexample with claim false: [ObjectOfWorship = [else -> True],
+ Evergreen = [else -> True],
+ FirTree = [else -> True]]","Counterexample with claim false: [ObjectOfWorship = [else -> True],
+ Evergreen = [else -> True],
+ FirTree = [else -> True]]"
+validation-162,True,True,True,True,2.5190009250000003,3.56094039699974,3.56094039699974,False,,
+validation-10,True,True,Failure,Failure,2.1196425269999963,2.7612367420001647,8.650757762000012,True,Translation error: Expected exactly 6 premise expressions,Translation error: Unbalanced expression: (or (not (and (GouldsWildTurkey Tom) (forall ((x E)) (distinct x (GouldsWildTurkey)))))
+validation-13,True,True,Failure,Failure,4.833652454999992,7.085603544999685,13.625301322999803,True,Translation error: Expecting value: line 1 column 1 (char 0),Translation error: Expecting value: line 1 column 1 (char 0)
+validation-43,True,True,Failure,Failure,3.1319716389998575,7.204810864000137,15.308992229000069,True,Translation error: Expected one balanced expression: (RankedHighlyByWTA z) (AmongMostActivePlayers z),"Translation error: b'(error ""line 11 column 50: unknown constant x"")\n(error ""line 13 column 35: unknown constant y"")\n(error ""line 14 column 35: unknown constant z"")\n'"
+validation-204,Unknown,True,Failure,Unknown,2.324809668999933,8.771167040999899,14.756917475999671,True,Translation error: Expected exactly 5 premise expressions,"Counterexample with claim false: [Nautico = E!val!0,
+ Fluminense = E!val!0,
+ Braga = E!val!0,
+ KnownAs = [else -> False],
+ LoanToNautico = [else -> True],
+ FootballPlayer = [else -> False],
+ equals = [else -> False],
+ BornIn1995 = [else -> False],
+ LoanToBraga = [else -> False],
+ FootballClub = [else -> False]]"
+validation-153,Unknown,Unknown,Failure,Failure,4.5366546690002,24.775951672000247,34.669673456000055,True,Translation error: Unterminated string starting at: line 1 column 15 (char 14),Translation error: Expecting value: line 1 column 1 (char 0)
+validation-74,True,True,Failure,Failure,4.375395286000185,4.848555786999896,9.68112253199979,True,Translation error: Expected one balanced expression: (Stock ko) (MatureStock ko),Translation error: Unbalanced expression: (or (and (GrowthStock ko) (or (VolatileStock ko) (not (and (Stock ko) (or (VolatileStock ko))))))
+validation-45,False,False,Failure,Failure,4.146828773999914,7.822848038999837,15.686770564999733,True,"Translation error: b'(error ""line 12 column 50: unknown constant x"")\n'","Translation error: b'(error ""line 12 column 50: unknown constant x"")\n'"
+validation-120,True,True,Failure,Failure,2.8578142469996237,6.482946908000031,11.93742292900015,True,Translation error: Invalid SMT expression: (LocatedIn BarutinCove SnowIsland) & (LocatedIn SnowIsland SouthShetlandIslands) & (LocatedIn SouthShetlandIslands Antar,Translation error: Expected exactly 5 premise expressions
+validation-65,False,False,Failure,Failure,3.7635935569996946,4.0131664240002465,8.269232309000017,True,Translation error: Use distinct symbols and reserve E for the entity sort,Translation error: Use distinct symbols and reserve E for the entity sort
+validation-17,Unknown,True,Failure,Failure,4.201302034000037,4.287755685999855,8.568909389000055,True,Translation error: Unbalanced expression: (not (and (Skittish,"Translation error: b'(error ""line 15 column 26: unknown constant x"")\n'"
+validation-1,Unknown,True,Failure,Unknown,7.277989532999982,8.39716401700025,16.58042797500002,True,"Translation error: b'(error ""line 10 column 14: invalid qualified/indexed identifier, \'_\' or \'as\' expected"")\n(error ""line 14 column 14: invalid qualified/indexed identifier, \'_\' or \'as\' expected"")\n'",
+validation-169,True,True,True,True,2.2254976710000847,4.067356299999574,4.067356299999574,False,,
+validation-11,False,Unknown,Failure,False,3.198165293999864,2.6818521909999617,7.592445555000268,True,Translation error: Expected exactly 6 premise expressions,"Claim unsat, negation sat. Check the translation."
+validation-173,False,True,Failure,Failure,10.57781815899989,6.488005229999999,13.184222664999652,True,"Translation error: b'(error ""line 9 column 27: unknown constant x"")\n(error ""line 11 column 36: unknown constant SevereCancer ((Array E Bool)) \ndeclared: (declare-fun SevereCancer (E) Bool) "")\n(error ""line 13 column 27: unknown constant y"")\n(error ""line 14 column 35: unknown constant z"")\n(error ""line 15 column 31: unknown constant z"")\n'","Translation error: b'(error ""line 9 column 27: unknown constant x"")\n(error ""line 11 column 38: Sorts E and (Array E Bool) are incompatible"")\n(error ""line 13 column 27: unknown constant y"")\n(error ""line 14 column 35: unknown constant z"")\n(error ""line 15 column 31: unknown constant z"")\n'"

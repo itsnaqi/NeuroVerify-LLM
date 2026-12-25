@@ -1,0 +1,16 @@
+{
+  "id": "validation-191",
+  "gold": "False",
+  "cot": "Unknown",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 4.458071701000108,
+  "z3_seconds": 4.4581794659998195,
+  "feedback_seconds": 8.86610859099983,
+  "retried": true,
+  "diagnostic": "The translated premises contradict each other.",
+  "remaining": "The translated premises contradict each other.",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that Yuri does not wear large-size clothes. We also know that if someone wears large shoes, they wear large-sized clothes. Therefore, Yuri does not wear large shoes. Since Yuri is a basketball player, and all basketball players are tall, Yuri is tall. However, if someone is tall, they wear large shoes, which is a contradiction. Therefore, Yuri is not a basketball player. Finally, since some basketball players are not American, and Yuri is not a basketball player, Yuri is not an American basketball player.\", \"label\": \"Unknown\"}",
+  "translation_raw": "{\"premises\": [\"(exists ((x E)) (and (BasketballPlayer x) (not (American x))))\",\n\"(forall ((x E)) (and (BasketballPlayer x) (Tall x)))\",\n\"(forall ((x E)) (=> (Tall x) (LargeShoes x)))\",\n\"(forall ((x E)) (=> (LargeShoes x) (LargeClothes x)))\",\n\"(not (LargeClothes yuri))\"],\n\"claim\": \"(and (American yuri) (not (BasketballPlayer yuri)))\",\n\"label\": \"False\"}",
+  "retry_raw": "{\"premises\": [\"(exists ((x E)) (and (BasketballPlayer x) (not (American x))))\",\n\"(forall ((x E)) (and (BasketballPlayer x) (Tall x)))\",\n\"(forall ((x E)) (=> (Tall x) (LargeShoes x)))\",\n\"(forall ((x E)) (=> (LargeShoes x) (LargeClothes x)))\",\n\"(not (LargeClothes yuri))\"],\n\"claim\": \"(and (American yuri) (not (BasketballPlayer yuri)))\",\n\"label\": \"False\"}"
+}

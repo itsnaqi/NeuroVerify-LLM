@@ -1,0 +1,16 @@
+{
+  "id": "validation-53",
+  "gold": "False",
+  "cot": "False",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.6463611369999853,
+  "z3_seconds": 10.098859246999837,
+  "feedback_seconds": 15.75356071599981,
+  "retried": true,
+  "diagnostic": "Translation error: Expecting value: line 1 column 1 (char 0)",
+  "remaining": "Translation error: Expected exactly 6 premise expressions",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that Romance languages are Indo-European languages and a language family. We also know that French and Spanish are both Romance languages, and German is related to Spanish. Since Basque is not related to any other language, it cannot be a Romance language. Therefore, Basque is not a Romance language.\", \"label\": \"False\"}",
+  "translation_raw": "Ollama generation failed: token repeat limit reached",
+  "retry_raw": "{\"premises\": [\n\"(forall ((x E)) (=> (RomanceLanguage x) (IndoEuropeanLanguage x)))\",\n\"(forall ((x E)) (RomanceLanguageFamily x))\",\n\"(forall ((x E)) (forall ((y E)) (=> (LanguageFamily x y) (related x y))))\",\n\"(exists ((x E)) (and (RomanceLanguage x) (and (RomanceLanguage y) (and (= x y) (not (= x y))))))\",\n\"(exists ((x E)) (and (related x y) (RomanceLanguage y)))\",\n\"(forall ((x E)) (not (related x y)))\",\n\"claim: (forall ((x E)) (=> (RomanceLanguage x) (RomanceLanguageFamily x)))\",\n\"label: Unknown\"\n]\n\n}"
+}

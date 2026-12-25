@@ -1,0 +1,16 @@
+{
+  "id": "validation-13",
+  "gold": "True",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 4.833652454999992,
+  "z3_seconds": 7.085603544999685,
+  "feedback_seconds": 13.625301322999803,
+  "retried": true,
+  "diagnostic": "Translation error: Expecting value: line 1 column 1 (char 0)",
+  "remaining": "Translation error: Expecting value: line 1 column 1 (char 0)",
+  "baseline_raw": "{\"reasoning\": \"From the third premise, if a game sells more than one million copies, then it will be selected into the Top 10 list. From the fourth premise, The Legend of Zelda sold more than one million copies. Therefore, The Legend of Zelda will be selected into the Top 10 list. From the second premise, all games in the Top 10 list are made by Japanese game companies. Therefore, The Legend of Zelda is made by a Japanese game company. From the first premise, A Japanese game company created the game The Legend of Zelda. Therefore, the same Japanese game company created The Legend of Zelda. This means that The Legend of Zelda is in the Top 10 list.\", \"label\": \"True\"}",
+  "translation_raw": "Ollama generation failed: token repeat limit reached",
+  "retry_raw": "Ollama generation failed: token repeat limit reached"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "validation-62",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.431415238000227,
+  "z3_seconds": 4.788880254000105,
+  "feedback_seconds": 9.727627076999852,
+  "retried": true,
+  "diagnostic": "Translation error: b'(error \"line 12 column 16: unknown constant E\")\\n(error \"line 14 column 16: unknown constant E\")\\n'",
+  "remaining": "Translation error: b'(error \"line 12 column 11: unknown constant E\")\\n(error \"line 14 column 21: unknown constant E\")\\n'",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that Mike is an international student and needs to apply for CPT if he wants to work in the US. Since Mike needs to apply for CPT, he must have an F1 visa (from premise 2). Therefore, Mike has an F1 visa.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (InternationalStudentInUS x) (or (F1Visa x) (J1Visa x))))\",\n\"(forall ((x E)) (=> (and (InternationalStudentInUS x) (F1Visa x)) (or (ApplyForCPT x) (ApplyForOPT x))))\",\n\"(Member E Mike)\",\n\"(forall ((x E)) (=> (and (InternationalStudentInUS x) (ApplyForCPT x)) (WorkInUS x)))\"],\n\"claim\": \"(Member E Mike (and (F1Visa Mike) (not (ApplyForOPT Mike))))\",\"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (=> (InternationalStudentInUS x) (or (F1Visa x) (J1Visa x))))\",\n\"(forall ((x E)) (=> (and (InternationalStudentInUS x) (F1Visa x)) (or (ApplyForCPT x) (ApplyForOPT x))))\",\n\"(= E Mike)\",\n\"(forall ((x E)) (=> (and (InternationalStudentInUS x) (ApplyForCPT x)) (WorkInUS x)))\"],\n\"claim\": \"(and (Member E Mike) (and (F1Visa Mike) (not (ApplyForOPT Mike))))\",\"label\": \"True\"}"
+}

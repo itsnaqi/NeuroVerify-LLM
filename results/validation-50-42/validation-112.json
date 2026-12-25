@@ -1,0 +1,16 @@
+{
+  "id": "validation-112",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "Unknown",
+  "feedback": "Unknown",
+  "cot_seconds": 2.338220273999923,
+  "z3_seconds": 2.7177059529999497,
+  "feedback_seconds": 5.549332520000007,
+  "retried": true,
+  "diagnostic": "Counterexample with claim false: [ObjectOfWorship = [else -> True],\n Evergreen = [else -> True],\n FirTree = [else -> True]]",
+  "remaining": "Counterexample with claim false: [ObjectOfWorship = [else -> True],\n Evergreen = [else -> True],\n FirTree = [else -> True]]",
+  "baseline_raw": "{\"reasoning\": \"From the first premise, all fir trees are evergreens. From the second premise, some objects of worship are fir trees. Therefore, some evergreens are objects of worship. But this does not entail that all evergreens are objects of worship. Hence, some evergreens are not objects of worship.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (FirTree x) (Evergreen x)))\", \"(exists ((x E)) (and (ObjectOfWorship x) (FirTree x)))\"], \"claim\": \"(exists ((x E)) (and (Evergreen x) (not (ObjectOfWorship x))))\", \"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (=> (FirTree x) (Evergreen x)))\", \"(exists ((x E)) (and (ObjectOfWorship x) (FirTree x)))\"], \"claim\": \"(exists ((x E)) (and (Evergreen x) (not (ObjectOfWorship x))))\", \"label\": \"True\"}"
+}

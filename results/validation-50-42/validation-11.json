@@ -1,0 +1,16 @@
+{
+  "id": "validation-11",
+  "gold": "False",
+  "cot": "Unknown",
+  "z3": "Failure",
+  "feedback": "False",
+  "cot_seconds": 3.198165293999864,
+  "z3_seconds": 2.6818521909999617,
+  "feedback_seconds": 7.592445555000268,
+  "retried": true,
+  "diagnostic": "Translation error: Expected exactly 6 premise expressions",
+  "remaining": "Claim unsat, negation sat. Check the translation.",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know Tom is not an Eastern wild turkey, Osceola wild turkey, Gould's wild turkey, Merriam's wild turkey, or Rio Grande wild turkey. Since there are only six types of wild turkeys, Tom must be an Ocellated wild turkey. But the premises do not rule out Tom being an Ocellated wild turkey, so we cannot conclude Tom is an Eastern wild turkey.\", \"label\": \"Unknown\"}",
+  "translation_raw": "{\"premises\": [\"(not (EasternWildTurkey Tom))\", \"(not (OsceolaWildTurkey Tom))\", \"(or (not (GouldsWildTurkey Tom)) (not (MerriamsWildTurkey Tom)) (not (RioGrandeWildTurkey Tom)))\", \"(WildTurkey Tom)\"], \"claim\": \"(EasternWildTurkey Tom)\", \"label\": \"False\"}",
+  "retry_raw": "{\"premises\": [\"(not (and (EasternWildTurkey Tom) (WildTurkey Tom)))\", \"(not (and (OsceolaWildTurkey Tom) (WildTurkey Tom)))\", \"(not (and (GouldsWildTurkey Tom) (WildTurkey Tom)))\", \"(not (and (MerriamsWildTurkey Tom) (WildTurkey Tom)))\", \"(not (and (RioGrandeWildTurkey Tom) (WildTurkey Tom)))\", \"(WildTurkey Tom)\"], \"claim\": \"(or (EasternWildTurkey Tom) (OsceolaWildTurkey Tom) (GouldsWildTurkey Tom) (MerriamsWildTurkey Tom) (RioGrandeWildTurkey Tom))\", \"label\": \"Unknown\"}"
+}

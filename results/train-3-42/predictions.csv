@@ -1,0 +1,8 @@
+id,gold,cot,z3,feedback,cot_seconds,z3_seconds,feedback_seconds,retried,diagnostic,remaining
+train-583,True,False,Failure,Failure,5.0204372590001185,6.111641616000043,12.325244495999868,True,Translation error: Invalid SMT expression: (=> (DeviceName 'IPod1) (ManagerControl 'IPod1)),Translation error: Invalid SMT expression: (=> (DeviceName 'IPod1) (ManagerControl 'IPod1))
+train-794,Unknown,False,Unknown,Unknown,2.2861338289999367,2.5678549470001144,5.333076491000156,True,"Counterexample with claim false: [Unhappy = [else -> False],
+ Hungry = [else -> False],
+ Uncomfortable = [else -> False]]","Counterexample with claim true: [Unhappy = [else -> True],
+ Hungry = [else -> True],
+ Uncomfortable = [else -> True]]"
+train-445,Unknown,True,Unknown,Unknown,4.20530107799982,9.061110915999961,9.061110915999961,False,,

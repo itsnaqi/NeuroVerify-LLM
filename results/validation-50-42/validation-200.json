@@ -1,0 +1,16 @@
+{
+  "id": "validation-200",
+  "gold": "False",
+  "cot": "False",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 4.029388108000148,
+  "z3_seconds": 5.107402512000135,
+  "feedback_seconds": 10.285824715000217,
+  "retried": true,
+  "diagnostic": "The translated premises contradict each other.",
+  "remaining": "The translated premises contradict each other.",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know Ailton Silva is a Brazilian footballer who plays for Nautico. We also know Nautico is a football club along with Braga, and Ailton was loaned out to Braga. Therefore, Ailton is a football player who plays for Nautico and was loaned out to Braga. This contradicts the premise that Ailton is a Brazilian footballer, as it implies he is not Brazilian. Hence, the conclusion that No one playing for Nautico is Brazilian is False.\", \"label\": \"False\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (and (= x Ailton) (BornIn1995 x)))\",\n\"(forall ((x E)) (and (= x Ailton) (FootballPlayer x)))\",\n\"(forall ((x E)) (and (= x Ailton) (BrazillianFootballer x) (FootballerFor x Nautico)))\",\n\"(forall ((x E)) (and (FootballerFor x Braga) (FootballerFor x Nautico)))\",\n\"(forall ((x E)) (not (FootballerFor x Fluminense)))\"],\n\"claim\": \"(forall ((x E)) (and (FootballerFor x Nautico) (not (Brazillian x))))\",\"label\":\"Unknown\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (and (= x Ailton) (BornIn1995 x)))\",\n\"(forall ((x E)) (and (= x Ailton) (FootballPlayer x)))\",\n\"(forall ((x E)) (and (= x Ailton) (BrazillianFootballer x) (FootballerFor x Nautico)))\",\n\"(forall ((x E)) (and (FootballerFor x Braga) (FootballerFor x Nautico)))\",\n\"(forall ((x E)) (not (FootballerFor x Fluminense)))\"],\n\"claim\": \"(forall ((x E)) (and (FootballerFor x Nautico) (not (Brazillian x))))\",\"label\":\"False\"}"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "validation-86",
+  "gold": "True",
+  "cot": "True",
+  "z3": "Unknown",
+  "feedback": "Unknown",
+  "cot_seconds": 4.578652295999973,
+  "z3_seconds": 5.164395913999897,
+  "feedback_seconds": 10.544253026999968,
+  "retried": true,
+  "diagnostic": "Counterexample with claim false: [subway = E!val!1,\n PopularAmongLocalResidents = [else ->\n                               Not(Var(0) == E!val!0)],\n TakeOutService = [E!val!1 -> True, else -> False],\n RatingGreaterThan9 = [else -> Not(Var(0) == E!val!0)],\n ListedInYelp = [else -> Not(Var(0) == E!val!0)],\n ManyNegativeReviews = [else -> Var(0) == E!val!0]]",
+  "remaining": "Counterexample with claim false: [subway = E!val!1,\n PopularAmongLocalResidents = [else ->\n                               Not(Var(0) == E!val!0)],\n TakeOutService = [E!val!1 -> True, else -> False],\n RatingGreaterThan9 = [else -> Not(Var(0) == E!val!0)],\n ListedInYelp = [else -> Not(Var(0) == E!val!0)],\n ManyNegativeReviews = [else -> Var(0) == E!val!0]]",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that if a restaurant is listed in Yelp's recommendations, it does not receive many negative reviews. We also know that all restaurants with a rating greater than 9 are listed in Yelp's recommendations. Since Subway has a rating greater than 9 or is popular among local residents, it must be listed in Yelp's recommendations. Therefore, Subway does not receive many negative reviews. Additionally, since Subway is not popular among local residents (otherwise it would have a rating greater than 9), it must provide take-out service. Hence, Subway provides take-out service and does not receive many negative reviews.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (ListedInYelp x) (not (ManyNegativeReviews x))))\",\n\"(forall ((x E)) (=> (RatingGreaterThan9 x) (ListedInYelp x)))\",\n\"(exists ((x E)) (and (not (TakeOutService x)) (ManyNegativeReviews x)))\",\n\"(forall ((x E)) (=> (PopularAmongLocalResidents x) (RatingGreaterThan9 x)))\",\n\"(or (and (RatingGreaterThan9 subway) (PopularAmongLocalResidents subway)) (not (TakeOutService subway)))\"],\n\"claim\": \"(and (not (TakeOutService subway)) (not (ManyNegativeReviews subway)))\",\n\"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (=> (ListedInYelp x) (not (ManyNegativeReviews x))))\",\n\"(forall ((x E)) (=> (RatingGreaterThan9 x) (ListedInYelp x)))\",\n\"(exists ((x E)) (and (not (TakeOutService x)) (ManyNegativeReviews x)))\",\n\"(forall ((x E)) (=> (PopularAmongLocalResidents x) (RatingGreaterThan9 x)))\",\n\"(or (and (RatingGreaterThan9 subway) (PopularAmongLocalResidents subway)) (not (TakeOutService subway)))\"],\n\"claim\": \"(and (not (TakeOutService subway)) (not (ManyNegativeReviews subway)))\",\n\"label\": \"True\"}"
+}

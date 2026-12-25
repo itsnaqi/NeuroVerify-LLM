@@ -1,0 +1,16 @@
+{
+  "id": "validation-85",
+  "gold": "Unknown",
+  "cot": "False",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 5.184913418000178,
+  "z3_seconds": 6.488468476999969,
+  "feedback_seconds": 13.130490069999723,
+  "retried": true,
+  "diagnostic": "Translation error: b'(error \"line 11 column 45: unknown constant E\")\\n(error \"line 12 column 41: unknown constant E\")\\n'",
+  "remaining": "Translation error: b'(error \"line 11 column 45: unknown constant E\")\\n(error \"line 12 column 41: unknown constant E\")\\n'",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that if a restaurant is listed in Yelp's recommendations, it does not receive many negative reviews. We also know that all restaurants with a rating greater than 9 are listed in Yelp's recommendations. Therefore, if a restaurant has a rating greater than 9, it does not receive many negative reviews. Additionally, we know that Subway has a rating greater than 9 or is popular among local residents. Since Subway provides take-out service, it must be popular among local residents. Therefore, Subway's rating is greater than 9. Finally, since Subway is popular among local residents, it is listed in Yelp's recommendations and does not receive many negative reviews. Therefore, Subway does not provide take-out service.\", \"label\": \"False\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (ListedInYelp x) (not (ManyNegativeReviews x))))\",\n\"(forall ((x E)) (=> (RatingGreaterThan9 x) (ListedInYelp x)))\",\n\"(exists ((x E)) (and (not (TakeOutService x)) (ManyNegativeReviews x)))\",\n\"(forall ((x E)) (=> (PopularAmongLocalResidents x) (RatingGreaterThan9 x)))\",\n\"(or (and (RatingGreaterThan9 (Subway E)) (not (TakeOutService (Subway E)))) (and (PopularAmongLocalResidents (Subway E)) (RatingGreaterThan9 (Subway E))))\"],\n\"claim\": \"(=> (and (TakeOutService (Subway E)) (ManyNegativeReviews (Subway E))) (and (RatingGreaterThan9 (Subway E)) (not (TakeOutService (Subway E)))))\",\n\"label\": \"Unknown\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (=> (ListedInYelp x) (not (ManyNegativeReviews x))))\",\n\"(forall ((x E)) (=> (RatingGreaterThan9 x) (ListedInYelp x)))\",\n\"(exists ((x E)) (and (not (TakeOutService x)) (ManyNegativeReviews x)))\",\n\"(forall ((x E)) (=> (PopularAmongLocalResidents x) (RatingGreaterThan9 x)))\",\n\"(or (and (RatingGreaterThan9 (Subway E)) (not (TakeOutService (Subway E)))) (and (PopularAmongLocalResidents (Subway E)) (RatingGreaterThan9 (Subway E))))\"],\n\"claim\": \"(=> (and (TakeOutService (Subway E)) (ManyNegativeReviews (Subway E))) (and (RatingGreaterThan9 (Subway E)) (not (TakeOutService (Subway E)))))\",\n\"label\": \"Unknown\"}"
+}

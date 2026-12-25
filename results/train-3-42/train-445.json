@@ -1,0 +1,16 @@
+{
+  "id": "train-445",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "Unknown",
+  "feedback": "Unknown",
+  "cot_seconds": 4.20530107799982,
+  "z3_seconds": 9.061110915999961,
+  "feedback_seconds": 9.061110915999961,
+  "retried": false,
+  "diagnostic": "",
+  "remaining": "",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we can conclude that Clyde is fascinated by the history of the Renaissance and other past eras. This is because he either is or is not nostalgic academics who enjoy learning. If he is, then he attends Renaissance fairs regularly. If he is not, then he is focused on the future and industry professions, which means he does not enjoy dressing up in old-fashioned and historical period clothing. Since he does attend Renaissance fairs regularly, he must be fascinated by the history of the Renaissance and other past eras.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (AttendsRenaissanceFairsRegularly x) (DressesUpInOldFashionedClothing x)))\",\n\"(forall ((x E)) (=> (FascinatedByRenaissanceHistory x) (AttendsRenaissanceFairsRegularly x)))\",\n\"(exists ((x E)) (or (FascinatedByRenaissanceHistory x) (not (NostalgicAcademicWhoEnjoysLearning x))))\",\n\"(forall ((x E)) (=> (FocusedOnFutureAndIndustryProfessions x) (not (NostalgicAcademicWhoEnjoysLearning x))))\",\n\"(forall ((x E)) (=> (HistoricalProfessorWhoIsPassionateAboutJobAndSubject x) (NostalgicAcademicWhoEnjoysLearning x)))\",\n\"(forall ((x E)) (=> (not (FocusedOnFutureAndIndustryProfessions x)) (and (not (FocusedOnFutureAndIndustryProfessions x)) (not (DressesUpInOldFashionedClothing x)))))\"],\n\"claim\": \"(AttendsRenaissanceFairsRegularly clyde)\",\"label\": \"Unknown\"}",
+  "retry_raw": null
+}

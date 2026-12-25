@@ -1,0 +1,16 @@
+{
+  "id": "train-794",
+  "gold": "Unknown",
+  "cot": "False",
+  "z3": "Unknown",
+  "feedback": "Unknown",
+  "cot_seconds": 2.2861338289999367,
+  "z3_seconds": 2.5678549470001144,
+  "feedback_seconds": 5.333076491000156,
+  "retried": true,
+  "diagnostic": "Counterexample with claim false: [Unhappy = [else -> False],\n Hungry = [else -> False],\n Uncomfortable = [else -> False]]",
+  "remaining": "Counterexample with claim true: [Unhappy = [else -> True],\n Hungry = [else -> True],\n Uncomfortable = [else -> True]]",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that if a person is hungry, they are uncomfortable, and if they are uncomfortable, they are unhappy. Therefore, if a person is not hungry, they are not uncomfortable, and since they are not unhappy if they are not uncomfortable, they are unhappy.\", \"label\": \"False\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (Hungry x) (Uncomfortable x)))\", \"(forall ((x E)) (=> (Uncomfortable x) (Unhappy x)))\"], \"claim\": \"(forall ((x E)) (=> (not (Hungry x)) (Unhappy x)))\", \"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (=> (Hungry x) (Uncomfortable x)))\", \"(forall ((x E)) (=> (Uncomfortable x) (Unhappy x)))\"], \"claim\": \"(forall ((x E)) (=> (not (Hungry x)) (Unhappy x)))\", \"label\": \"False\"}"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "validation-46",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.820473682000056,
+  "z3_seconds": 2.4350287160000335,
+  "feedback_seconds": 4.914628136999909,
+  "retried": true,
+  "diagnostic": "The translated premises contradict each other.",
+  "remaining": "The translated premises contradict each other.",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that all cats are mammals and some pets are not mammals. Since all cats are mammals, it's possible that some pets are cats. However, this would mean that some pets are mammals, which contradicts the second premise. Therefore, it's impossible for some pets to be cats, so the conclusion that no pets are cats is true.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (and (Cat x) (Mammal x)))\", \"(exists ((x E)) (and (Pet x) (not (Mammal x))))\"], \"claim\": \"(forall ((x E)) (=> (Pet x) (not (Cat x))))\", \"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (and (Cat x) (Mammal x)))\", \"(exists ((x E)) (and (Pet x) (not (Mammal x))))\"], \"claim\": \"(forall ((x E)) (=> (Pet x) (not (Cat x))))\", \"label\": \"Unknown\"}"
+}

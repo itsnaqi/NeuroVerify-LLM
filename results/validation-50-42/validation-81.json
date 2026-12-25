@@ -1,0 +1,16 @@
+{
+  "id": "validation-81",
+  "gold": "True",
+  "cot": "True",
+  "z3": "Unknown",
+  "feedback": "Unknown",
+  "cot_seconds": 5.7141264550000415,
+  "z3_seconds": 4.307842394999852,
+  "feedback_seconds": 8.669932474999996,
+  "retried": true,
+  "diagnostic": "Counterexample with claim false: [B = E!val!0,\n Spicy = [else -> False],\n Cupcake = [else -> True],\n Hotpot = [else -> True],\n Bakery = [else -> True],\n ProductOfBakedByMelissa = [else -> True]]",
+  "remaining": "Counterexample with claim true: [B = E!val!0,\n Spicy = [else -> False],\n Cupcake = [else -> False],\n Bakery = [else -> False],\n ProductOfBakedByMelissa = [else -> False],\n Hotpot = [else -> False]]",
+  "baseline_raw": "{\"reasoning\": \"From the premise 'No bakery is spicy.', we know that no bakery is spicy. From the premise 'All cupcakes are bakeries.', we know that all cupcakes are bakeries. From the premise 'All products of Baked by Melissa are cupcakes.', we know that all products of Baked by Melissa are cupcakes. From the premise 'If dried Thai chilies are spicy or a bakery, then dried Thai chilies are a hotpot or are spicy.', we know that if dried Thai chilies are a product of Baked by Melissa, then they are spicy. Therefore, if dried Thai chilies are a product of Baked by Melissa, then they are spicy. This contradicts the premise 'No bakery is spicy.', so we conclude that dried Thai chilies are not a product of Baked by Melissa.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(not (Spicy B))\", \"(forall ((x E)) (=> (Cupcake x) (Bakery x)))\", \"(forall ((x E)) (=> (Spicy x) (Hotpot x)))\", \"(forall ((x E)) (=> (ProductOfBakedByMelissa x) (Cupcake x)))\", \"(=> (or (Spicy B) (Bakery B)) (or (Hotpot B) (Spicy B)))\"], \"claim\": \"(not (ProductOfBakedByMelissa B))\", \"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(not (Spicy B))\", \"(forall ((x E)) (=> (Cupcake x) (Bakery x)))\", \"(forall ((x E)) (=> (Spicy x) (Hotpot x)))\", \"(forall ((x E)) (=> (ProductOfBakedByMelissa x) (Cupcake x)))\", \"(=> (or (Spicy B) (Bakery B)) (or (Hotpot B) (Spicy B)))\"], \"claim\": \"(not (ProductOfBakedByMelissa B))\", \"label\": \"False\"}"
+}

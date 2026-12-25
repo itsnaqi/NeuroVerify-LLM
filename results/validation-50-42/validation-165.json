@@ -1,0 +1,16 @@
+{
+  "id": "validation-165",
+  "gold": "Unknown",
+  "cot": "False",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.0822024190001684,
+  "z3_seconds": 4.062228670000195,
+  "feedback_seconds": 8.073761245000014,
+  "retried": true,
+  "diagnostic": "Translation error: b'(error \"line 12 column 62: unknown constant y\")\\n(error \"line 13 column 28: unknown constant z\")\\n'",
+  "remaining": "Translation error: b'(error \"line 12 column 57: invalid function application, arguments missing\")\\n(error \"line 13 column 28: unknown constant z\")\\n'",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that roses are given out on TV on some Mondays at 8 pm. We also know that Breaking Bad is not a reality TV show. Therefore, it cannot be on Monday at 8 pm. Hence, the conclusion is False.\", \"label\": \"False\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (GivenOutOnTV x) (OnTheBachelor x)))\",\n\"(forall ((x E)) (=> (OnTheBachelor x) (PortraysRealPeople x)))\",\n\"(forall ((x E)) (=> (PortraysRealPeople x) (RealityTV x)))\",\n\"(forall ((x E)) (=> (RealityTV x) (not (RealityTVShow y))))\",\n\"(not (RealityTVShow z))\"],\n\"claim\": \"(and (GivenOutOnTV w) (OnMondayAt8pm w))\",\n\"label\": \"Unknown\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (=> (GivenOutOnTV x) (OnTheBachelor x)))\",\n\"(forall ((x E)) (=> (OnTheBachelor x) (PortraysRealPeople x)))\",\n\"(forall ((x E)) (=> (PortraysRealPeople x) (RealityTV x)))\",\n\"(forall ((x E)) (=> (RealityTV x) (not (RealityTV))))\",\n\"(not (RealityTVShow z))\"],\n\"claim\": \"(and (GivenOutOnTV w) (OnMondayAt8pm w))\",\n\"label\": \"Unknown\"}"
+}

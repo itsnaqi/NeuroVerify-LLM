@@ -1,0 +1,16 @@
+{
+  "id": "validation-77",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 1.7943134569998165,
+  "z3_seconds": 4.339648734999855,
+  "feedback_seconds": 8.791554958999996,
+  "retried": true,
+  "diagnostic": "Translation error: b'(error \"line 9 column 24: unknown constant x\")\\n(error \"line 10 column 29: unknown constant x\")\\n(error \"line 11 column 29: unknown constant x\")\\n(error \"line 12 column 24: unknown constant x\")\\n(error \"line 13 column 24: unknown constant x\")\\n(error \"line 14 column 29: unknown constant x\")\\n'",
+  "remaining": "Translation error: b'(error \"line 9 column 24: unknown constant x\")\\n(error \"line 10 column 29: unknown constant x\")\\n(error \"line 11 column 29: unknown constant x\")\\n(error \"line 12 column 24: unknown constant x\")\\n(error \"line 13 column 24: unknown constant x\")\\n(error \"line 14 column 29: unknown constant x\")\\n'",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we can conclude that Mary works in student jobs on campus (from 2 and 1). Then, she needs to earn money to help pay for her college tuition (from 1).\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(=> (StudentJob x) (NeedsMoney x))\", \"(=> (FrequentTakeout x) (StudentJob x))\", \"(or (FrequentTakeout x) (DiningHall x))\", \"(=> (DiningHall x) (not (PickyEater x)))\", \"(=> (DiningHall x) (EatsTime x))\", \"(=> (and (StudentJob x) (NeedsMoney x)) (or (not (PickyEater x)) (not (NeedsMoney x))))\"], \"claim\": \"(NeedsMoney mary)\", \"label\": \"Unknown\"}",
+  "retry_raw": "{\"premises\": [\"(=> (StudentJob x) (NeedsMoney x))\", \"(=> (FrequentTakeout x) (StudentJob x))\", \"(or (FrequentTakeout x) (DiningHall x))\", \"(=> (DiningHall x) (not (PickyEater x)))\", \"(=> (DiningHall x) (EatsTime x))\", \"(=> (and (StudentJob x) (NeedsMoney x)) (or (not (PickyEater x)) (not (NeedsMoney x))))\"], \"claim\": \"(NeedsMoney mary)\", \"label\": \"Unknown\"}"
+}

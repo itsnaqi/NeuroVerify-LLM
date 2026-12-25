@@ -1,0 +1,16 @@
+{
+  "id": "validation-166",
+  "gold": "False",
+  "cot": "Unknown",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 4.0978799909999,
+  "z3_seconds": 4.948410870000089,
+  "feedback_seconds": 9.934500602000071,
+  "retried": true,
+  "diagnostic": "Translation error: b'(error \"line 13 column 40: invalid function application, arguments missing\")\\n(error \"line 14 column 33: invalid function application, arguments missing\")\\n'",
+  "remaining": "Translation error: b'(error \"line 13 column 40: invalid function application, arguments missing\")\\n(error \"line 14 column 33: invalid function application, arguments missing\")\\n'",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that roses are given out on TV on some Mondays at 8 pm. We also know that Breaking Bad is not a reality TV show. Since all shows portraying the lives of real people are reality TV shows, and everything on the Bachelor portrays the lives of real people, the Bachelor is not a reality TV show. Therefore, the roses given out on TV are not given out on the Bachelor. This means that the conclusion that Breaking Bad is a TV show in which roses are given out on Monday at 8 pm is possible.\", \"label\": \"Unknown\"}",
+  "translation_raw": "{\"premises\": [\"(exists ((x E)) (and (MondaysAt8pmTV x) (RosesGivenOut x)))\",\n\"(forall ((x E)) (=> (RosesGivenOut x) (OnTheBachelor x)))\",\n\"(forall ((x E)) (=> (OnTheBachelor x) (PortraysRealPeople x)))\",\n\"(forall ((x E)) (=> (PortraysRealPeople x) (RealityTVShow x)))\",\n\"(not (RealityTVShow (BreakingBad)))\"],\n\"claim\": \"(and (TVShow (BreakingBad)) (MondaysAt8pmTV (BreakingBad)) (RosesGivenOut (BreakingBad)))\",\n\"label\": \"Unknown\"}",
+  "retry_raw": "{\"premises\": [\"(exists ((x E)) (and (MondaysAt8pmTV x) (RosesGivenOut x)))\",\n\"(forall ((x E)) (=> (RosesGivenOut x) (OnTheBachelor x)))\",\n\"(forall ((x E)) (=> (OnTheBachelor x) (PortraysRealPeople x)))\",\n\"(forall ((x E)) (=> (PortraysRealPeople x) (RealityTVShow x)))\",\n\"(not (RealityTVShow (BreakingBad)))\"],\n\"claim\": \"(and (TVShow (BreakingBad)) (MondaysAt8pmTV (BreakingBad)) (RosesGivenOut (BreakingBad)))\",\n\"label\": \"Unknown\"}"
+}

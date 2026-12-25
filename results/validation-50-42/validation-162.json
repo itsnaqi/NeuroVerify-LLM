@@ -1,0 +1,16 @@
+{
+  "id": "validation-162",
+  "gold": "True",
+  "cot": "True",
+  "z3": "True",
+  "feedback": "True",
+  "cot_seconds": 2.5190009250000003,
+  "z3_seconds": 3.56094039699974,
+  "feedback_seconds": 3.56094039699974,
+  "retried": false,
+  "diagnostic": "",
+  "remaining": "",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that if George likes music, he wants to compose. If George has access to a program, he can compose. And if George can compose and wants to compose, he will compose. We can combine these premises to conclude that if George likes music and has access to a program, he will compose.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (LikesMusic x) (WantsToCompose x)))\",\n\"(forall ((x E)) (=> (HasAccessToProgram x) (CanCompose x)))\",\n\"(forall ((x E)) (=> (and (CanCompose x) (WantsToCompose x)) (WillCompose x)))\"],\n\"claim\": \"(=> (and (LikesMusic george) (HasAccessToProgram george)) (WillCompose george))\",\"label\":\"True\"}",
+  "retry_raw": null
+}

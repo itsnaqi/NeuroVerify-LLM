@@ -1,0 +1,16 @@
+{
+  "id": "validation-107",
+  "gold": "True",
+  "cot": "Unknown",
+  "z3": "Unknown",
+  "feedback": "Unknown",
+  "cot_seconds": 2.9246577309997974,
+  "z3_seconds": 4.65135499400003,
+  "feedback_seconds": 4.65135499400003,
+  "retried": false,
+  "diagnostic": "",
+  "remaining": "",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that Tom's family faces economic hardship. Since ETS provides financial aid to those who prove economic hardship, Tom might receive financial aid. This could potentially reduce the cost of taking the GRE test. However, there is no guarantee that Tom will receive aid or that the aid will be enough to bring the cost below $300. Therefore, the conclusion is Unknown.\", \"label\": \"Unknown\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (Hardship x) (FinancialAid x)))\",\n\"(forall ((x E)) (=> (FinancialAid x) (CostBelow300 x)))\",\n\"(forall ((x E)) (=> (CostBelow300 x) (not (Cost205 x))))\",\n\"(forall ((x E)) (=> (SingleParent x) (Hardship x)))\",\n\"(forall ((x E)) (=> (Unemployed x) (Hardship x)))\"],\n\"claim\": \"(exists ((x E)) (and (SingleParent x) (Unemployed x) (not (Cost205 x))))\",\"label\": \"Unknown\"}",
+  "retry_raw": null
+}

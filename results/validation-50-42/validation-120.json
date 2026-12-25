@@ -1,0 +1,16 @@
+{
+  "id": "validation-120",
+  "gold": "True",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.8578142469996237,
+  "z3_seconds": 6.482946908000031,
+  "feedback_seconds": 11.93742292900015,
+  "retried": true,
+  "diagnostic": "Translation error: Invalid SMT expression: (LocatedIn BarutinCove SnowIsland) & (LocatedIn SnowIsland SouthShetlandIslands) & (LocatedIn SouthShetlandIslands Antar",
+  "remaining": "Translation error: Expected exactly 5 premise expressions",
+  "baseline_raw": "{\"reasoning\": \"Using the premises, we can conclude that Barutin Cove is located in Antarctica (since it's on Snow Island, which is part of the South Shetland Islands, and the South Shetland Islands are part of Antarctica). Since it's named after the Bulgarian settlement of Barutin, there is at least one cove in Antarctica named after a place in Bulgaria.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (LocatedIn x BarutinCove) (NamedAfter x Barutin)))\",\n\"(LocatedIn BarutinCove SnowIsland) & (LocatedIn SnowIsland SouthShetlandIslands) & (LocatedIn SouthShetlandIslands Antarctica)\",\n\"(forall ((x E)) (=> (LocatedIn x SnowIsland) (LocatedIn SnowIsland SouthShetlandIslands)))\",\n\"(forall ((x E)) (=> (LocatedIn x SouthShetlandIslands) (LocatedIn SouthShetlandIslands Antarctica)))\",\n\"(forall ((x E)) (forall ((y E)) (forall ((z E)) (=> (LocatedIn x y) (LocatedIn y z) => (LocatedIn x z)))))\"],\n\"claim\": \"(exists ((x E)) (and (LocatedIn x Antarctica) (NamedAfter x Barutin)))\",\"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (=> (LocatedIn x BarutinCove) (NamedAfter x Barutin)))\",\n\"(LocatedIn BarutinCove SnowIsland) => (LocatedIn SnowIsland SouthShetlandIslands) => (LocatedIn SouthShetlandIslands Antarctica)\",\n\"(LocatedIn SnowIsland SouthShetlandIslands) => (LocatedIn SouthShetlandIslands Antarctica)\",\n\"(forall ((x E)) (forall ((y E)) (forall ((z E)) (=> (LocatedIn x y) (LocatedIn y z) => (LocatedIn x z)))))\"],\n\"claim\": \"(exists ((x E)) (and (LocatedIn x Antarctica) (NamedAfter x Barutin)))\",\"label\": \"Unknown\"}"
+}

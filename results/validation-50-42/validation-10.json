@@ -1,0 +1,16 @@
+{
+  "id": "validation-10",
+  "gold": "True",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.1196425269999963,
+  "z3_seconds": 2.7612367420001647,
+  "feedback_seconds": 8.650757762000012,
+  "retried": true,
+  "diagnostic": "Translation error: Expected exactly 6 premise expressions",
+  "remaining": "Translation error: Unbalanced expression: (or (not (and (GouldsWildTurkey Tom) (forall ((x E)) (distinct x (GouldsWildTurkey)))))",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know Tom is not an Eastern, Osceola, Gould's, Merriam's, or Rio Grande wild turkey. The only type left is Ocellated. Therefore, Tom must be an Ocellated wild turkey.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(not (EasternWildTurkey Tom))\", \"(not (OsceolaWildTurkey Tom))\", \"(or (not (GouldsWildTurkey Tom)) (not (MerriamsWildTurkey Tom)) (not (RioGrandeWildTurkey Tom)))\", \"(WildTurkey Tom)\"], \"claim\": \"(OcellatedWildTurkey Tom)\", \"label\": \"Unknown\"}",
+  "retry_raw": "{\"premises\": [\"(not (and (EasternWildTurkey Tom) (forall ((x E)) (distinct x (EasternWildTurkey)))))\",\n\"(not (and (OsceolaWildTurkey Tom) (forall ((x E)) (distinct x (OsceolaWildTurkey)))))\",\n\"(or (not (and (GouldsWildTurkey Tom) (forall ((x E)) (distinct x (GouldsWildTurkey)))))\",\n\"(or (not (and (MerriamsWildTurkey Tom) (forall ((x E)) (distinct x (MerriamsWildTurkey)))))\",\n\"(or (not (and (RioGrandeWildTurkey Tom) (forall ((x E)) (distinct x (RioGrandeWildTurkey)))))\",\n\"(WildTurkey Tom)\"],\n\"claim\": \"(OcellatedWildTurkey Tom)\", \"label\": \"Unknown\"}"
+}

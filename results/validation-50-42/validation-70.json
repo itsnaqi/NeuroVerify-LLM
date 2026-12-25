@@ -1,0 +1,16 @@
+{
+  "id": "validation-70",
+  "gold": "True",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 2.6970006270000795,
+  "z3_seconds": 4.334411010999929,
+  "feedback_seconds": 7.66853154599994,
+  "retried": true,
+  "diagnostic": "Translation error: Expected one balanced expression: (Badults Badults) (Piloted_In_July_2013 Badults) (On_BBC_Three Badults)",
+  "remaining": "Translation error: Invalid SMT expression: (= Badults (Working_Title \"The_Secret_Dude_Society\"))",
+  "baseline_raw": "{\"reasoning\": \"From the premise that Andrew Collins was the script editor for Badults, we know he was involved in the series. From the premise that the working title was \\\"The Secret Dude Society\\\", we know that is the working title for Badults. Therefore, Andrew Collins was the script editor for a series with the working title \\\"The Secret Dude Society\\\".\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (and (Badults x) (British_Sitcom_Series x)))\",\n\"(Badults Badults) (Piloted_In_July_2013 Badults) (On_BBC_Three Badults)\",\n\"(Badults Badults) (Working_Title \\\"The_Secret_Dude_Society\\\")\",\n\"(forall ((x E)) (and (Script_Editor x) (Andrew_Collins x)))\"],\n\"claim\": \"(forall ((x E)) (and (Script_Editor x) (Working_Title \\\"The_Secret_Dude_Society\\\") x))\",\n\"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(forall ((x E)) (and (Badults x) (British_Sitcom_Series x)))\",\n\"(= Badults Badults)\",\n\"(= Badults (Working_Title \\\"The_Secret_Dude_Society\\\"))\",\n\"(= (Script_Editor Badults) (Andrew_Collins))\"],\n\"claim\": \"(= (Script_Editor Badults) (Working_Title \\\"The_Secret_Dude_Society\\\"))\",\n\"label\": \"True\"}"
+}

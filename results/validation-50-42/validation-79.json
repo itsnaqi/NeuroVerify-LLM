@@ -1,0 +1,16 @@
+{
+  "id": "validation-79",
+  "gold": "False",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 6.6652425380000295,
+  "z3_seconds": 4.883576664999964,
+  "feedback_seconds": 9.838476653000043,
+  "retried": true,
+  "diagnostic": "Translation error: b'(error \"line 9 column 24: unknown constant x\")\\n(error \"line 10 column 29: unknown constant x\")\\n(error \"line 11 column 29: unknown constant x\")\\n(error \"line 12 column 24: unknown constant x\")\\n(error \"line 13 column 24: unknown constant x\")\\n'",
+  "remaining": "Translation error: b'(error \"line 9 column 24: unknown constant x\")\\n(error \"line 10 column 29: unknown constant x\")\\n(error \"line 11 column 29: unknown constant x\")\\n(error \"line 12 column 24: unknown constant x\")\\n(error \"line 13 column 24: unknown constant x\")\\n'",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that if Mary works in student jobs on campus, then she needs to earn money to help pay for her college tuition. We also know that if people order takeout frequently in college, then they work in student jobs on campus. Since Mary works in student jobs on campus, she needs to earn money to help pay for her college tuition. This implies that she does not order takeout frequently in college. Therefore, she enjoys the dining hall meals and recipes. Since she enjoys the dining hall meals and recipes, she is not picky nor spends a lot of her time eating and catching up with friends in the campus dining halls. This implies that she is not picky nor needs to earn money to help pay for her college tuition. Therefore, she either is not a picky eater or, if she is, then she spends a lot of her time eating and catching up with friends in the campus dining halls.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(=> (StudentJob x) (NeedsMoney x))\", \"(=> (FrequentTakeout x) (StudentJob x))\", \"(or (FrequentTakeout x) (DiningHall x))\", \"(=> (DiningHall x) (not (PickyEater x)))\", \"(=> (DiningHall x) (EatsAndCatchesUp x))\", \"(=> (and (StudentJob Mary) (NeedsMoney Mary)) (or (not (PickyEater Mary)) (not (NeedsMoney Mary))))\"], \"claim\": \"(or (not (PickyEater Mary)) (EatsAndCatchesUp Mary))\", \"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(=> (StudentJob x) (NeedsMoney x))\", \"(=> (FrequentTakeout x) (StudentJob x))\", \"(or (FrequentTakeout x) (DiningHall x))\", \"(=> (DiningHall x) (not (PickyEater x)))\", \"(=> (DiningHall x) (EatsAndCatchesUp x))\", \"(=> (and (StudentJob Mary) (NeedsMoney Mary)) (or (not (PickyEater Mary)) (not (NeedsMoney Mary))))\"], \"claim\": \"(or (not (PickyEater Mary)) (EatsAndCatchesUp Mary))\", \"label\": \"Unknown\"}"
+}

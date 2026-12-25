@@ -1,0 +1,16 @@
+{
+  "id": "validation-31",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "Failure",
+  "feedback": "Failure",
+  "cot_seconds": 3.128566666999859,
+  "z3_seconds": 6.983159059000172,
+  "feedback_seconds": 14.42868624100015,
+  "retried": true,
+  "diagnostic": "Translation error: Invalid SMT expression: (or (GrandSlamChampion ?x) (OscarNominatedActor ?x))",
+  "remaining": "Translation error: Invalid SMT expression: (or (GrandSlamChampion ?x) (and (OscarNominatedActor ?x) (Celebrity ?x)))",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that Djokovic is either a Grand Slam champion or an Oscar-nominated actor. We also know that if Djokovic is a Grand Slam champion, then he is a professional tennis player, and if he is an Oscar-nominated actor, then he is a celebrity. Since Djokovic is famous and an athlete, we can conclude that he is a Grand Slam champion.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(or (GrandSlamChampion ?x) (OscarNominatedActor ?x))\",\n\"(forall ((?x E)) (=> (GrandSlamChampion ?x) (ProfessionalTennisPlayer ?x)))\",\n\"(forall ((?x E)) (=> (OscarNominatedActor ?x) (Celebrity ?x)))\",\n\"(forall ((?x E)) (=> (ProfessionalTennisPlayer ?x) (Athlete ?x)))\",\n\"(forall ((?x E)) (=> (Celebrity ?x) (WellPaid ?x)))\",\n\"(forall ((?x E)) (=> (Athlete ?x) (Famous ?x)))\",\n\"(forall ((?x E)) (=> (WellPaid ?x) (TaxHaven ?x)))\",\n\"(=> (and (Famous Djokovic) (Athlete Djokovic)) (WellPaid Djokovic))\"],\n\"claim\": \"(GrandSlamChampion Djokovic)\",\"label\": \"True\"}",
+  "retry_raw": "{\"premises\": [\"(or (GrandSlamChampion ?x) (and (OscarNominatedActor ?x) (Celebrity ?x)))\",\n\"(forall ((?x E)) (=> (GrandSlamChampion ?x) (ProfessionalTennisPlayer ?x)))\",\n\"(forall ((?x E)) (=> (OscarNominatedActor ?x) (Celebrity ?x)))\",\n\"(forall ((?x E)) (=> (ProfessionalTennisPlayer ?x) (Athlete ?x)))\",\n\"(forall ((?x E)) (=> (Celebrity ?x) (WellPaid ?x)))\",\n\"(forall ((?x E)) (=> (Athlete ?x) (Famous ?x)))\",\n\"(forall ((?x E)) (=> (WellPaid ?x) (TaxHaven ?x)))\",\n\"(=> (and (Famous Djokovic) (Athlete Djokovic)) (WellPaid Djokovic))\"],\n\"claim\": \"(GrandSlamChampion Djokovic)\",\"label\": \"True\"}"
+}

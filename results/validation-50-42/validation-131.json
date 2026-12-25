@@ -1,0 +1,16 @@
+{
+  "id": "validation-131",
+  "gold": "Unknown",
+  "cot": "True",
+  "z3": "True",
+  "feedback": "True",
+  "cot_seconds": 3.3405318640000132,
+  "z3_seconds": 6.1788411449999785,
+  "feedback_seconds": 6.1788411449999785,
+  "retried": false,
+  "diagnostic": "",
+  "remaining": "",
+  "baseline_raw": "{\"reasoning\": \"From the premises, we know that if John has a wedding, then he has at least one child. We also know that if John has a well-attended wedding, then he either has a wedding in July or travels to Paris for his honeymoon. Since John does not travel to Paris for his honeymoon and does not have a wedding, he must have a wedding in July. Therefore, John has at least one child.\", \"label\": \"True\"}",
+  "translation_raw": "{\"premises\": [\"(forall ((x E)) (=> (HasWedding x) (HasChild x)))\",\n\"(forall ((x E)) (=> (TravelsToParis x) (HasWedding x)))\",\n\"(forall ((x E)) (=> (HasWeddingInJuly x) (TravelsToParis x)))\",\n\"(exists ((x E)) (and (HasWeddingInJuly x) (WellAttended x)))\",\n\"(forall ((x E)) (=> (HasChild x) (not (TravelsToParis x)) (not (HasWedding x))))\",\n\"(forall ((x E)) (=> (HasWellAttendedWedding x) (or (HasWeddingInJuly x) (TravelsToParis x))))\"],\n\"claim\": \"(exists ((x E)) (HasChild x))\",\"label\": \"True\"}",
+  "retry_raw": null
+}
